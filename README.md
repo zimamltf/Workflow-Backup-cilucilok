@@ -61,3 +61,4 @@ Hanya program open bounty yang benar-benar membayar; nominal tak disebut tetap m
 - `docs/konsistensi.md` — anti-drift, formasi/refill, klaim lane, rolling, cek error.
 - `docs/improvisasi.md` — brief goal-bukan-resep, stall trigger, IMPROVEMENT wajib.
 - `docs/ops-guard-heartbeat-sweep.md` — guard/heartbeat/sweep, akun uji, pengirim, SLA, reply-watch, standing arithmetic.
+- `annex-lens24/` — annex 196 item Point 24 (71 Web2 · 49 Web3 · 76 methodology): `references/web2.md`, `references/web3.md`, `references/methodology.md` + SKILL/README/complete package. Masuk workflow aktif: brief guard poin 14/16 mewajibkan path annex verbatim tiap brief audit, completion menyebut annex item yang bit atau "annex dibaca, no bite" beralasan; skill security-audit-methodology baris 41 + Point 24 merujuk annex sebagai konten per-kelas battery (tidak menggantikan three-state closing).
